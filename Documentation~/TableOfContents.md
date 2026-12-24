@@ -1,0 +1,7 @@
+* [About PreCompressedImageLoader](index)
+	* [Loading textures](loading-textures)
+	* [Downloading and caching](downloading-and-caching)
+	* [Showing images in uGUI](ui-component)
+	* [Encoding ASTC and DDS](encoding)
+	* [File formats and orientation](file-formats)
+	* [API reference](api-reference)

@@ -1,0 +1,9 @@
+artifacts/**
+build/**
+.build_script/**
+node_modules/**
+Documentation~/ApiDocs/**
+.DS_Store
+.npmrc
+.npmignore
+.gitignore

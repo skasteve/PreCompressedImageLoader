@@ -1,0 +1,10 @@
+artifacts/**
+build/**
+.build_script/**
+node_modules/**
+.DS_Store
+.npmrc
+!Documentation~
+npm-debug.log
+.idea/
+.vs/
